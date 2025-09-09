@@ -1,0 +1,1142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>web.dev</title>
+    <link
+      rel="icon"
+      type="image/png"
+      href="Assets/Icon/web-dev-icon-clean.png"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,400,0,0&icon_names=image"
+    />
+    <style>
+      * {
+        margin: 0px;
+        box-sizing: border-box;
+        font-family: "Inter", sans-serif;
+      }
+
+      .main-header {
+        display: flex;
+        flex-direction: row;
+        position: sticky;
+        align-items: center;
+        justify-content: space-between;
+        top: 0px;
+        width: 100%;
+        background-color: white;
+      }
+      p {
+        line-height: 1.7;
+      }
+      h2 {
+        font-size: 35px;
+        font-weight: 500;
+        align-self: flex-start;
+      }
+      h2:hover {
+        text-decoration: underline;
+        cursor: pointer;
+      }
+      h3 {
+        color: #1a73e8;
+        font-weight: 500;
+      }
+      h3:hover {
+        text-decoration: underline;
+        cursor: pointer;
+      }
+      h5 {
+        font-weight: 300;
+        margin-top: 20px;
+      }
+      h5:hover {
+        color: blue;
+        text-decoration: underline;
+        cursor: pointer;
+      }
+      .input-label:hover {
+      text-decoration: none;
+      cursor:none;
+      color:black;
+      }
+
+      .main-bar-items {
+        outline: none;
+        cursor: pointer;
+        border: none;
+        background-color: white;
+        color: #5f6368;
+      }
+      .main-bar-items:hover {
+        color: black;
+      }
+      .search-button:hover {
+        outline: solid 3px skyblue;
+        background-color: plum;
+      }
+      .search-button:focus {
+        outline: solid 3px skyblue;
+        background-color: plum;
+      }
+      .sign-in-button {
+        border-radius: 15px;
+        border: none;
+        cursor: pointer;
+        font-size: 15px;
+        color: black;
+        background-color: white;
+      }
+      .sign-in-button:hover {
+        background-color: #f5f6f7;
+      }
+      .main-style-button {
+        border: 2px solid #1a73e8;
+        background-color: #f5f6f7;
+        color: #1a73e8;
+        border-radius: 50px;
+        cursor: pointer;
+        padding: 12px 35px;
+        font-size: 18px;
+        font-weight: 500;
+        margin: 10px;
+      }
+      .full-container {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px 0;
+      }
+
+      .max-container {
+        width: 100%;
+        width: 1400px;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        padding:0px 20px;
+      }
+      .max-container-column {
+        width: 100%;
+        width: 1400px;
+
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+      }
+
+      .main-style-button:hover {
+        color: #f5f6f7;
+        background-color: #1a73e8;
+      }
+      .card-container {
+        width: 350px;
+        height: 200px;
+        border-radius: 20px;
+      }
+      .gray-container {
+        background-color: #f5f6f7;
+        border-radius: 20px;
+        margin-right: 20px;
+        padding:10px 20px;
+        height: 610px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+      }
+      .inner-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        margin:30px 20px;
+        height: 100%;
+      }
+
+      .inner-container2 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: space-between;
+        padding: 50px;
+        gap: 20px;
+        width: 400px;
+        height: 470px;
+      }
+      .feature-container {
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: center;
+        width: 420px;
+        min-width: 420px;
+      }
+      .footer-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        width: 420px;
+        min-width: 420px;
+      }
+      .input-field {
+        display: flex;
+        flex-direction: column;
+        margin-top: 20px;
+    
+      }
+      input {
+        padding: 10px;
+      }
+      input:focus {
+      padding:12px;
+      border-bottom:1px solid blue;
+      border-top:none;
+      border-right: none;
+      border-left: none;
+      }
+      .subscribe-button {
+      
+        
+            color: #1a73e8;
+            font-weight:500;
+            margin-top: 20px;
+            padding: 10px;
+            background-color: #ffffff;
+            cursor: pointer;
+            border:none;
+            border-radius: 3px;
+          
+      }
+      .subscribe-button:hover {
+      background-color: #b0cef2;
+      }
+    </style>
+  </head>
+  <body style="display: flex; flex-direction: column">
+    <!--This is the (START)  of main header-->
+    <div class="main-header">
+      <div
+        style="
+          display: flex;
+          flex-direction: row;
+          justify-content: center;
+          align-items: center;
+          min-width: 700px;
+        "
+      >
+        <!--This is the Start of LEFT Section-->
+        <a href="https://web.dev/">
+          <img
+            src="https://www.gstatic.com/devrel-devsite/prod/v7f9e36f6d186549b8ffe909dedf2851d752c55d39aba6c518bdd33de03ff1b45/web/images/lockup.svg"
+            style="width: 250px; height: 60px"
+          />
+        </a>
+        <div style="margin-left: 40px">
+          <button class="main-bar-items">Resources ▼</button>
+          <button class="main-bar-items" style="margin-left: 12px">
+            Baseline
+          </button>
+          <button class="main-bar-items" style="margin-left: 31px">Blog</button>
+          <button class="main-bar-items" style="margin-left: 31px">
+            Case Studies
+          </button>
+        </div>
+      </div>
+      <!--This is the End of Left Section-->
+
+      <div
+        style="
+          display: flex;
+          flex-direction: row;
+          justify-content: center;
+          align-items: center;
+        "
+      >
+        <!--This is the Start of Right Section-->
+        <input
+          class="search-button"
+          placeholder="🔍︎ Search"
+          style="border-radius: 20px; border: none; background-color: #f5f6f7"
+        />
+
+        <button
+          class="main-bar-items"
+          style="font-size: 20px; margin-left: 5px"
+        >
+          <abbr title="Appearance:Light Theme" style="text-decoration: none"
+            >☀︎</abbr
+          >
+        </button>
+        <select
+
+          class="language-button"
+          name="language"
+          id="lang"
+          style="
+            border:0.8px;
+            border-color: #5f6368;
+            background-color:#F5F6F7;
+            padding:5px;
+            color: #5f6368;
+            font-size: 15px;
+  
+          "
+        >
+          <option value="en">🌐 English</option>
+          <option value="de">🌐 Deutsch</option>
+          <option value="es-419">🌐 Español - América Latina</option>
+          <option value="id">🌐 Bahasa Indonesia</option>
+          <option value="it">🌐 Italiano</option>
+          <option value="pl">🌐 Polski</option>
+          <option value="pt-BR">🌐 Português - Brasil</option>
+          <option value="vi">🌐 Tiếng Việt</option>
+          <option value="tr">🌐 Türkçe</option>
+          <option value="fr">🌐 Français</option>
+          <option value="ar">🌐 العربية (Arabic)</option>
+          <option value="hi">🌐 हिन्दी (Hindi)</option>
+          <option value="zh-TW">🌐 繁體中文 (Traditional Chinese)</option>
+          <option value="zh-CN">🌐 简体中文 (Simplified Chinese)</option>
+          <option value="th">🌐 ไทย (Thai)</option>
+        </select>
+        <button class="sign-in-button">Sign In</button>
+      </div>
+      <!--This is the End of Right Section-->
+    </div>
+    <!--This is the (END) of main header-->
+    <!--This is Separator-->
+    <!--This is the (START) of Blue Ribbon-->
+    <div
+      style="
+        width: 100%;
+        padding: 30px;
+        color: white;
+        background-color: #1a73e8;
+        align-items: center;
+        justify-content: space-between;
+      "
+    >
+      Guidance to build modern web experiences that work on any browser.
+    </div>
+    <!--This is the (END) of Blue Ribbon-->
+    <!--This is Separator-->
+    <!--This is the (START) BUILDING WEB TOGETHER-->
+    <div class="full-container" style="background-color: #ffffff">
+      <div
+        class="max-container"
+        style="background-color: #ffffff; padding: 50px 0px"
+      >
+        <div style="min-width: 550px; width: 550px">
+          <h1 style="font-size: 70px">Building a better web, together</h1>
+          <br />
+          <p style="font-size: 20px; line-height: 1.7; text-align: left">
+            We want to help you build beautiful, accessible, fast, and secure
+            websites that work cross-browser, and for all of your users. This
+            site is our home for content to help you on that journey, written by
+            members of the Chrome team, and external experts who specialize in
+            web development topics such as accessibility, performance, design,
+            and more.
+          </p>
+        </div>
+        <div style="min-width: 550px; display: flex; align-items: center">
+          <img
+            src="https://web.dev/static/images/home-blue_720.png"
+            style="border-radius: 20px; width: 550px"
+          />
+        </div>
+      </div>
+    </div>
+    <!--This is the (END)  BUILDING WEB TOGETHER-->
+    <!--This is Separator-->
+    <!--This is the (START) "BASELINE COMES TO GOOGLE I/O"-->
+    <div class="full-container" style="background-color: #f5f6f7">
+      <div class="max-container">
+        <div style="display: flex; flex-direction: column; align-items: center">
+          <h2 style="text-align: start">Baseline comes to Google I/O!</h2>
+          <br />
+          <p>
+            Google I/O is on, and Baseline is part of the mix! Learn what's new
+            in Baseline, Baseline tooling, as well as new content to help you
+            adopt Baseline in your projects.
+          </p>
+          <div>
+            <button class="main-style-button">What's new in web</button>
+            <button class="main-style-button">All things Baseline</button>
+          </div>
+        </div>
+        <div>
+          <img
+            src="https://web.dev/static/baseline/image/baseline-wordmark_720.png"
+            style="width: 300px; border-radius: 20px"
+          />
+        </div>
+      </div>
+    </div>
+    <!--This is the (END) "BASELINE COMES TO GOOGLE I/O"-->
+    <!--This is Separator-->
+    <!--This is the (START) "AI and the web,Optimize INP,Payments & Identity"-->
+    <div class="full-container" style="background-color: #ffffff">
+      <div class="max-container">
+        <div class="gray-container">
+          <div class="inner-container">
+            <img
+              class="card-container"
+              src="https://web.dev/static/images/ai-feature_960.png"
+            />
+            <h2>AI and the web</h2>
+            <p>
+              Discover resources created to help you understand and build
+              performant, web-first experiences with AI.
+            </p>
+            <button class="main-style-button">Learn more</button>
+          </div>
+        </div>
+        <div class="gray-container">
+          <div class="inner-container">
+            <img
+              class="card-container"
+              src="https://web.dev/static/images/inp-cwv.v2_960.png"
+            />
+            <h2>Optimize INP</h2>
+            <p>
+              Interaction to Next Paint (INP) is now a Core Web Vital metrics.
+              Start measuring and optimizing your site's INP.
+            </p>
+            <button class="main-style-button">Learn more</button>
+          </div>
+        </div>
+        <div class="gray-container" style="margin:0px">
+          <div class="inner-container">
+            <img
+              class="card-container"
+              src="https://web.dev/static/identity/image/hero-identity_960.png"
+            />
+            <h2>Payments & Identity</h2>
+            <p>
+              Read up on the latest features and best practices when it comes to
+              identity and payment processing.
+            </p>
+            <button class="main-style-button">Learn more</button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--This is the (END) "AI and the web,Optimize INP,Payments & Identity"-->
+    <!--This is Separator-->
+    <!--This is the (START) "HTML,CSS,Javascript"-->
+    <div class="full-container" style="background-color: #f5f6f7">
+      <div class="max-container-column">
+        <p style="font-size: 17px">
+          <span style="font-size: 20px">Explore the web platform</span>
+          <br />
+          <br />
+          The web platform is a constantly evolving ecosystem of browser
+          features and APIs that developers can use to make websites that are
+          easy and delightful to use. These pages are pathways for you to dive
+          into each part of the web platform on web.dev—at your pace:
+        </p>
+        <div
+          style="
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            width: 100%;
+            justify-content: space-between;
+            margin-top:40px;
+          "
+        >
+          <div class="gray-container">
+            <div
+              class="inner-container2"
+              style="
+                background-color: #ffffff;
+                border-radius: 30px;
+                padding: 50px;
+              "
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="48px"
+                viewBox="0 -960 960 960"
+                width="48px"
+                fill="#1f1f1f"
+              >
+                <path
+                  d="M180-120q-24 0-42-18t-18-42v-600q0-24 18-42t42-18h600q24 0 42 18t18 42v600q0 24-18 42t-42 18H180Zm0-60h600v-600H180v600Zm56-97h489L578-473 446-302l-93-127-117 152Zm-56 97v-600 600Z"
+                />
+              </svg>
+              <h3>HTML</h3>
+              <p style="text-align: center">
+                HTML is the document layer of the web, providing structure and
+                semantics for pages.
+              </p>
+              <button class="main-style-button">Learn more</button>
+            </div>
+          </div>
+          <div class="gray-container">
+            <div
+              class="inner-container2"
+              style="background-color: #ffffff; border-radius: 30px"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="48px"
+                viewBox="0 -960 960 960"
+                width="48px"
+                fill="#1f1f1f"
+              >
+                <path
+                  d="M180-120q-24.75 0-42.37-17.63Q120-155.25 120-180v-600q0-24.75 17.63-42.38Q155.25-840 180-840h600q24.75 0 42.38 17.62Q840-804.75 840-780v600q0 24.75-17.62 42.37Q804.75-120 780-120H180Zm453-60h147v-600H633v600Zm-60 0v-600H180v600h393Zm60 0h147-147Z"
+                />
+              </svg>
+
+              <h3>CSS</h3>
+              <p style="text-align: center">
+                CSS is the presentation layer of the web, and allows you to your
+                web pages look just like you want them to.
+              </p>
+              <button class="main-style-button">Learn more</button>
+            </div>
+          </div>
+          <div class="gray-container">
+            <div
+              class="inner-container2"
+              style="background-color: #ffffff; border-radius: 30px"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                height="48px"
+                viewBox="0 -960 960 960"
+                width="48px"
+                fill="#1f1f1f"
+              >
+                <path
+                  d="M320-242 80-482l242-242 43 43-199 199 197 197-43 43Zm318 2-43-43 199-199-197-197 43-43 240 240-242 242Z"
+                />
+              </svg>
+
+              <h3>Javascript</h3>
+              <p style="text-align: center">
+                JavaScript provides rich interactivity to web pages, allowing
+                developers to build richly interactive websites that help users
+                to perform tasks and accomplish goals.
+              </p>
+              <button class="main-style-button">Learn more</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--This is the (END) "HTML,CSS,Javascript"-->
+    <!--This is separator-->
+    <!--This is the (START) "COURSE CONTENT of HTML,CSS,Javascript"-->
+    <div class="full-container" style="background-color: #ffffff">
+      <div class="max-container-column">
+        <p style="font-size: 17px">
+          <span style="font-size: 20px">Learn the web platform</span>
+          <br />
+          <br />
+          New to the web platform? We've got you covered! Dive into each part of
+          the web platform with these courses curated specifically for beginners
+          to HTML, CSS, and JavaScript.
+        </p>
+        <div
+          style="
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            width: 100%;
+            justify-content: center;
+            margin-top:70px;
+          "
+        >
+          <div class="gray-container">
+            <div class="inner-container">
+              <img
+                class="card-container"
+                src="https://web.dev/static/learn/html/card_960.png"
+              />
+              <p style="align-self: flex-start; font-size: 12px">Course</p>
+              <h2>Learn HTML</h2>
+              <p>
+                A solid overview of HTML for developers, from novice to expert
+                level HTML.
+              </p>
+              <button class="main-style-button">Learn more</button>
+            </div>
+          </div>
+          <div class="gray-container">
+            <div class="inner-container">
+              <img
+                class="card-container"
+                src="https://web.dev/static/learn/css/card_960.png"
+              />
+              <p style="align-self: flex-start; font-size: 12px">Course</p>
+              <h2>Learn CSS</h2>
+              <p>
+                A guide to CSS with modules covering everything from
+                accessibility to z-index.
+              </p>
+              <button class="main-style-button">Learn more</button>
+            </div>
+          </div>
+          <div class="gray-container">
+            <div class="inner-container">
+              <img
+                class="card-container"
+                src="https://web.dev/static/learn/javascript/card_960.png"
+              />
+              <p style="align-self: flex-start; font-size: 12px">Course</p>
+              <h2>Learn JavaScript</h2>
+              <p>An in-depth course on the basics of JavaScript.</p>
+              <button class="main-style-button">Learn more</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--This is the (END) "COURSE CONTENT of HTML,CSS,Javascript"-->
+    <!--This is separator-->
+    <!--This is the (START) "Keep up on web development news"-->
+    <div class="full-container" style="background-color: #f5f6f7">
+      <div class="max-container">
+        <div style="display: flex; flex-direction: column; align-items: center">
+          <h2 style="text-align: start">Keep up on web development news</h2>
+          <br />
+          <p>
+            Our blog contains the latest news in web development, including new
+            web platform features, updates to Baseline, AI, Core Web Vitals, and
+            more. Keep up with the latest blog reading our blog.
+          </p>
+          <div>
+            <button class="main-style-button">Read the blog</button>
+          </div>
+        </div>
+        <div>
+          <img
+            src="https://web.dev/static/images/blog-header_720.png"
+            style="width: 300px; border-radius: 20px"
+          />
+        </div>
+      </div>
+    </div>
+    <!--This is the (END) "Keep up on web development news"-->
+    <!--This is separator-->
+    <!--This is the (START) of Baseline-->
+    <div class="full-container">
+      <div class="max-container" style="gap: 20px;">
+        <div class="feature-container">
+          <h2>Baseline</h2>
+          <br />
+          <p>Get up to speed with the latest updates and news on Baseline.</p>
+          <br />
+          <button class="main-style-button">More on Baseline</button>
+        </div>
+        <div class="feature-container">
+          <h3>What's my Baseline?</h3>
+          <br />
+          <p>
+            At Chrome, we want to know what your Baseline target is—and here's
+            how you can help!
+          </p>
+          <br />
+          <h3>July 2025 Baseline monthly digest</h3>
+          <br />
+          <p>Read about various happenings with Baseline during July 2025.</p>
+        </div>
+        <div class="feature-container">
+          <h3>Baseline for CSS properties now in Chrome DevTools</h3>
+          <br />
+          <p>
+            Baseline information is now available for CSS properties in the
+            Elements panel of Chrome DevTools.
+          </p>
+          <br />
+          <h3>How to use Baseline in your project</h3>
+          <br />
+          <p>
+            Learn how to integrate Baseline into your project with this codelab.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--This is the (END)of Baseline-->
+    <!--This is separator-->
+    <!--This is the (START) of CSS and UI design-->
+    <div class="full-container" style="background-color: #f5f6f7">
+      <div class="max-container" style="gap: 20px;">
+        <div class="feature-container">
+          <h2>CSS and UI design</h2>
+          <br />
+          <p>
+            Learn the latest tips and techniques to use in your work, right now.
+          </p>
+          <br />
+          <button class="main-style-button">Explore CSS</button>
+        </div>
+        <div class="feature-container">
+          <h3>Adapting typography to user preference using CSS</h3>
+          <br />
+          <p>
+            Adapt a font to your users' preferences, so they're maximally
+            comfortable reading your content
+          </p>
+          <br />
+          <h3>What are source maps?</h3>
+          <br />
+          <p>Improve web debugging experience with source maps.</p>
+        </div>
+        <div class="feature-container">
+          <h3>New CSS color spaces and functions in all major engines</h3>
+          <br />
+          <p>
+            All major engines now support the new CSS color spaces and
+            functions. Find out how they can bring vibrancy to your designs.
+          </p>
+          <br />
+          <h3>CSS subgrid</h3>
+          <br />
+          <p>
+            Subgrid is now interoperable across all three major engines. Find
+            out how to use it.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--This is the (END} of CSS and UI Design-->
+    <!--This is separator-->
+    <!--This is the (START) Core Web vitals -->
+    <div class="full-container" style="background-color: #ffffff">
+      <div class="max-container" style="gap: 20px;">
+        <div class="feature-container">
+          <h2>Core Web Vitals</h2>
+          <br />
+          <p>
+            Build faster websites and apps by understanding Core Web Vitals and
+            other metrics.
+          </p>
+          <br />
+          <button class="main-style-button">Explore Core Web Vitals</button>
+        </div>
+        <div class="feature-container">
+          <h3>The most effective ways to improve Core Web Vitals</h3>
+          <br />
+          <p>
+            A collection of best practices for optimizing websites' Core Web
+            Vitals performance based on the state of the web.
+          </p>
+          <br />
+          <h3>Common misconceptions about how to optimize LCP</h3>
+          <br />
+          <p>
+            Explore common misconceptions about optimizing Largest Contentful
+            Paint by looking beyond image optimization and considering factors
+            like Time to First Byte and resource load delay.
+          </p>
+        </div>
+        <div class="feature-container">
+          <h3>How to optimize INP</h3>
+          <br />
+          <p>Learn how to optimize for the Interaction to Next Paint metric.</p>
+          <br />
+          <h3>Best practices for measuring Web Vitals in the field</h3>
+          <br />
+          <p>
+            Guidance for collecting and reporting Web Vitals quickly and
+            reliably.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--This is the (END) Core Web vitals -->
+    <!--This is separator-->
+    <!--This is the (START) Progressive Web Apps-->
+    <div class="full-container" style="background-color: #f5f6f7">
+      <div class="max-container" style="gap: 20px;">
+        <div class="feature-container">
+          <h2>Progressive Web Apps</h2>
+          <br />
+          <p>Create capable web experiences.</p>
+          <br />
+          <button class="main-style-button">More on PWA</button>
+        </div>
+        <div class="feature-container">
+          <h3>Learn PWA</h3>
+          <br />
+          <p>
+            A course that breaks down every aspect of modern progressive web app
+            development.
+          </p>
+          <br />
+          <h3>New patterns for amazing apps</h3>
+          <br />
+          <p>
+            Dive into a fantastic collection of new patterns for amazing apps,
+            including clipboard patterns, file patterns, and advanced app
+            patterns.
+          </p>
+        </div>
+        <div class="feature-container">
+          <h3>TransformStream is now supported cross browser.</h3>
+          <br />
+          <p>
+            All major engines now support the new CSS color spaces and
+            functions. Find out how they can bring vibrancy to your designs.
+          </p>
+          <br />
+          <h3>Project Fugu API showcase</h3>
+          <br />
+          <p>On the Chrome Developers site, explore capabilities APIs.</p>
+        </div>
+      </div>
+    </div>
+    <!--This is the (END) Progressive Web Apps-->
+    <!--This is separator-->
+    <!--This is the (START) Accessible for all-->
+    <div class="full-container" style="background-color: #ffffff">
+      <div class="max-container" style="gap: 20px;">
+        <div class="feature-container">
+          <h2>Accessible for all</h2>
+          <br />
+          <p>
+            Learn how to make your sites more accessible for people with
+            disabilities, whether permanent, temporary, or situational.
+          </p>
+          <br />
+          <button class="main-style-button">More on acessibility</button>
+        </div>
+        <div class="feature-container">
+          <h3>Learn Accessibility</h3>
+          <br />
+          <p>
+            Our new course is a great entry point and reference for
+            accessibility topics.
+          </p>
+          <br />
+          <h3>Building the main navigation for a website</h3>
+          <br />
+          <p>
+            This tutorial describes how to build an accessible main navigation
+            of a website. You learn about semantic HTML, accessibility, and how
+            using ARIA attributes can sometimes do more harm than good.
+          </p>
+        </div>
+        <div class="feature-container">
+          <h3>Testing web design color contrast</h3>
+          <br />
+          <p>
+            An overview of three tools and techniques for testing and verifying
+            accessible color contrast of your design.
+          </p>
+          <br />
+          <h3>Community highlight: Melanie Sumner</h3>
+          <br />
+          <p>
+            Read our interview with Melanie, a software engineer who specializes
+            in digital accessibility.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--This is the (END) Accessible for all-->
+    <!--This is separator-->
+    <!--This is the (START) Payments and identity-->
+    <div
+      class="full-container"
+      style="background-color: #f5f6f7; outline: 0.2px solid silver"
+    >
+      <div class="max-container" style="gap: 20px;">
+        <div class="feature-container">
+          <h2>Payments and identity</h2>
+          <br />
+          <p>
+            Find the latest techniques and best practices for payments and
+            helping users safely log into your sites and apps.
+          </p>
+          <br />
+          <button class="main-style-button">More on identity</button>
+        </div>
+        <div class="feature-container">
+          <h3>Create a passkey for passwordless logins</h3>
+          <br />
+          <p>Passkeys make user accounts safer, simpler, easier to use.</p>
+          <br />
+          <h3>Web payments overview</h3>
+          <br />
+          <p>Learn more about Web Payments and how they work.</p>
+        </div>
+        <div class="feature-container">
+          <h3>Sign in with a passkey</h3>
+          <br />
+          <p>
+            Create a sign in experience that uses passkeys while still
+            accommodating existing password users.
+          </p>
+          <br />
+          <h3>Payment and address form best practices</h3>
+          <br />
+          <p>
+            Maximize conversions by helping your users complete address and
+            payment forms as quickly and easily as possible.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--This is the (END) Payments and identity-->
+    <!--This is separator-->
+    <!--This is (START) of Developer Newsletters-->
+    <div
+      class="full-container"
+      style="background-color: #f5f6f7; outline: 0.2px solid silver"
+    >
+      <div
+        style="
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+          justify-content: space-between;
+          width: 632px;
+        "
+      >
+        <h1 style="font-size: 50px">Developer Newsletter</h1>
+        <br />
+        <p>
+          Get the latest news, techniques and updates straight to your inbox.
+        </p>
+        <div
+          style="
+            width: 100%;
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            gap: 20px;
+          "
+        >
+          <div class="input-field">
+            <h5 class="input-label">First Name</h5>
+            <input
+              style="width: 300px; outline: 0.5px solid #f0f2f3"
+              label="name"
+              placeholder="First Name"
+            />
+          </div>
+          <div class="input-field">
+            <h5 class="input-label">Last Name</h5>
+            <input
+              style="width: 300px;"
+              label="name"
+              placeholder="Last Name"
+            />
+          </div>
+        </div>
+        <div
+          class="input-field"
+          style="width: 100%;"
+        >
+          <h5 class="input-label">Your Email</h5>
+          <input label="email" placeholder="Your Email" style="width: 100%" />
+
+          <div class="input-field">
+            <h5>Country</h5>
+            <select
+              name="country"
+              id="country"
+              style="
+                outline: 0.1px;
+                outline-color: #5f6368;
+                color: #5f6368;
+                font-size: 15px;
+                padding: 10px;
+                color: black;
+                font-weight: 500;
+              "
+            >
+              <option value="US">United States</option>
+              <option value="de">Deutsch</option>
+              <option value="es-419">Español - América Latina</option>
+              <option value="id">Bahasa Indonesia</option>
+              <option value="it">Italiano</option>
+              <option value="pl">Polski</option>
+              <option value="pt-BR">Português - Brasil</option>
+              <option value="vi">Tiếng Việt</option>
+              <option value="tr">Türkçe</option>
+              <option value="fr">Français</option>
+              <option value="ar">العربية (Arabic)</option>
+              <option value="hi">हिन्दी (Hindi)</option>
+              <option value="zh-TW">繁體中文 (Traditional Chinese)</option>
+              <option value="zh-CN">简体中文 (Simplified Chinese)</option>
+              <option value="th">ไทย (Thai)</option>
+            </select>
+          </div>
+        </div>
+        <br />
+        <p>
+          Don't worry, no spam here! Your information will only be used for
+          web.dev and Chrome related updates and our emails are typically no
+          more than 1-2 times a month. You can unsubscribe anytime.
+        </p>
+        <div
+          style="
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+            margin-top: 20px;
+          "
+        >
+          <input type="checkbox" style="margin-right: 20px" />
+          <p>Add me to the web.dev mailing list.</p>
+        </div>
+        <div
+          style="
+            display: flex;
+            flex-direction: row;
+            width: 100%;
+            margin-top: 20px;
+          "
+        >
+          <input type="checkbox" style="margin-right: 20px" />
+          <p>
+            I accept Google's Terms and Conditions and acknowledge that my
+            information will be used in accordance with Google's Privacy
+            Policy..
+          </p>
+        </div>
+        <div
+          style="
+            display: flex;
+            flex-direction: row;
+            background-color: #F5F6F7;
+            justify-content: space-between;
+            outline: 1px solid silver;
+            width: 300px;
+            align-items: center;
+            padding: 20px;
+            margin-top: 20px;
+          "
+        >
+          <input type="checkbox" style="width:30px;height:60px;"/>
+          <p style="padding:0px;">I'm not a robot</p>
+          <img
+            src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ad/RecaptchaLogo.svg/2048px-RecaptchaLogo.svg.png"
+            style="width: 70px; height: 70px;"
+          />
+        </div>
+        <button class="subscribe-button"
+        >
+          Subscribe
+        </button>
+      </div>
+    </div>
+    <!--This is (END) of Developer Newsletters-->
+    <!--This is separator-->
+    <!--This is (START) of Footer-->
+    <footer>
+      <!--This is max container for footer-->
+      <div class="full-container"
+      >
+      <div style="display:flex;justify-content:center;align-items:center;">
+        <div class="footer-container">
+          <a href="https://web.dev/">
+            <img
+              src="https://www.gstatic.com/devrel-devsite/prod/v7f9e36f6d186549b8ffe909dedf2851d752c55d39aba6c518bdd33de03ff1b45/web/images/lockup.svg"
+              style="width: 150px"
+            />
+          </a>
+          <p>
+            We want to help you build beautiful, accessible, fast, and secure
+            websites that work cross-browser, and for all of your users. This
+            site is our home for content to help you on that journey, written by
+            members of the Chrome team, and external experts.
+          </p>
+        </div>
+        <div class="footer-container">
+          <p>Contribute</p>
+          <h5>File a bug</h5>
+          <h5>See open issues</h5>
+        </div>
+        <div class="footer-container">
+          <p>Chrome for Developers</p>
+          <h5>Chrome for Developers</h5>
+          <h5>Chromium updates</h5>
+          <h5>Case studies</h5>
+          <h5>Podcasts & shows</h5>
+        </div>
+        <div class="footer-container">
+          <p>Follow</p>
+          <h5>@ChromiumDev on X</h5>
+          <h5>YouTube</h5>
+          <h5>Chrome for Developers on LinkedIn</h5>
+          <h5>RSS</h5>
+        </div>
+        </div>
+      </div>
+      <div style="display: flex; flex-direction: column">
+        <div style="border: 1px solid silver; margin: 20px"></div>
+        <div
+          style="
+            display: flex;
+            flex-direction: row;
+            justify-content: space-between;
+            align-items: center;
+            padding:0px 30px;
+            margin-bottom:20px;
+          "
+        >
+          <div
+            style="
+              display: flex;
+              flex-direction: row;
+              gap: 5px;
+              align-items: center;
+              justify-content:center;
+            "
+          >
+            <h5 style="margin: 0px">Terms</h5>
+            <p>|</p>
+            <h5 style="margin: 0px">Privacy</h5>
+          </div>
+          <div>
+            <select
+              name="language"
+              id="lang"
+              style="
+                outline: 0.1px;
+                outline-color: #5f6368;
+                border-radius: 10px;
+                color: #5f6368;
+                font-size: 15px;
+              "
+            >
+              <option value="en">🌐 English</option>
+              <option value="de">🌐 Deutsch</option>
+              <option value="es-419">🌐 Español - América Latina</option>
+              <option value="id">🌐 Bahasa Indonesia</option>
+              <option value="it">🌐 Italiano</option>
+              <option value="pl">🌐 Polski</option>
+              <option value="pt-BR">🌐 Português - Brasil</option>
+              <option value="vi">🌐 Tiếng Việt</option>
+              <option value="tr">🌐 Türkçe</option>
+              <option value="fr">🌐 Français</option>
+              <option value="ar">🌐 العربية (Arabic)</option>
+              <option value="hi">🌐 हिन्दी (Hindi)</option>
+              <option value="zh-TW">🌐 繁體中文 (Traditional Chinese)</option>
+              <option value="zh-CN">🌐 简体中文 (Simplified Chinese)</option>
+              <option value="th">🌐 ไทย (Thai)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+      <!--This is (END) of Footer-->
+    </footer>
+  </body>
+</html>
